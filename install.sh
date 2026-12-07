@@ -13,7 +13,7 @@
 # Environment overrides: SCREENSAVERS_REPO, SCREENSAVERS_BRANCH, SCREENSAVERS_URL
 set -euo pipefail
 
-REPO="${SCREENSAVERS_REPO:-erkfuntime/terminal-screensavers}"
+REPO="${SCREENSAVERS_REPO:-erkfuntime-lang/terminal-screensavers}"
 BRANCH="${SCREENSAVERS_BRANCH:-main}"
 URL="${SCREENSAVERS_URL:-https://raw.githubusercontent.com/${REPO}/${BRANCH}/screensavers.py}"
 NAME="screensavers"
