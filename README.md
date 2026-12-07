@@ -9,19 +9,19 @@ No dependencies beyond Python 3 (curses is built in).
 **One-liner (system-wide, needs sudo):**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/screensavers/main/install.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/erkfuntime-lang/terminal-screensavers/main/install.sh | sudo bash
 ```
 
 **Without sudo** (installs to `~/.local/bin`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/screensavers/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/erkfuntime-lang/terminal-screensavers/main/install.sh | bash
 ```
 
 **From a clone:**
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/screensavers.git
+git clone https://github.com/erkfuntime-lang/terminal-screensavers.git
 cd screensavers
 sudo make install        # or: ./install.sh
 ```
@@ -29,13 +29,13 @@ sudo make install        # or: ./install.sh
 **With pip / pipx:**
 
 ```bash
-pipx install git+https://github.com/YOUR_GITHUB_USER/screensavers.git
+pipx install git+https://github.com/erkfuntime-lang/terminal-screensavers.git
 ```
 
 **Uninstall:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/YOUR_GITHUB_USER/screensavers/main/install.sh | sudo bash -s -- --uninstall
+curl -fsSL https://raw.githubusercontent.com/erkfuntime-lang/terminal-screensavers/main/install.sh | sudo bash -s -- --uninstall
 # or from a clone: sudo make uninstall
 ```
 
