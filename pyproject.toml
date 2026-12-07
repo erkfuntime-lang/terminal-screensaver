@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screensavers"
+version = "1.0.0"
+description = "A collection of 47 terminal screensavers (pipes, matrix, hollywood, life and more)"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = ["Environment :: Console :: Curses", "Operating System :: POSIX"]
+
+[project.scripts]
+screensavers = "screensavers:main"
+saver = "screensavers:main"
+
+[tool.setuptools]
+py-modules = ["screensavers"]
